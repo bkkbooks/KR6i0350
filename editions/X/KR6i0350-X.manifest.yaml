@@ -1,0 +1,98 @@
+canonical_identifier: bkk:krp/KR6i0350/X/v1
+canonical_location: https://kanripo.org/bkk/KR6i0350/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楞伽經精解評林
+  identifiers:
+    krp: KR6i0350
+    cbeta: X18n0333
+    cbeta_old_id: X18n0333
+    authorityid: CA0001947
+    json_key: X0333
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X18/X18n0333.xml
+    old_id: X18n0333
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0350_000-X.yaml, hash: 'sha256:51dab05134d891ca80eee347a70e503bdae9af36d6139d28daa53fe58508cef5'}
+  - {seq: 1, filename: KR6i0350_001-X.yaml, hash: 'sha256:6b17a2b9d90fe94448df4c5156a99eb891b6ee50c1a324322626e098e764d0dd'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0350_000-X.markers.yaml, hash: 'sha256:262ca20a41ed21d5c81eef843fedc0e7ba7cd4e731edd47ab342d0637586a011'}
+  - {seq: 1, role: markers, filename: assets/KR6i0350_001-X.markers.yaml, hash: 'sha256:f73568d8e4094a67f56279a1ba6241985ee27f0f3ce7f716e118761239940dfe'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 40641
+  label: 楞伽阿䟦多羅寶法經精解評林
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 經題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-2
+    span:
+    - body
+    - 520
+    - 520
+  label: 一切佛語心品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-3
+    span:
+    - body
+    - 13556
+    - 13556
+  label: 一切佛語心品第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-4
+    span:
+    - body
+    - 25128
+    - 25128
+  label: 一切佛語心品第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-5
+    span:
+    - body
+    - 32303
+    - 32303
+  label: 一切佛語心品第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-6
+    span:
+    - body
+    - 40620
+    - 40620
+  label: 楞伽經心印一卷
+  type: mulu
+  level: 1
+hash: sha256:b030552317506f732446cc244d565568d74ae2afa3f0248aec27ef1898ed33e0

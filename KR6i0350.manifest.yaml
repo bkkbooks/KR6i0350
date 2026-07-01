@@ -1,0 +1,102 @@
+canonical_identifier: bkk:krp/KR6i0350/v1
+canonical_location: https://kanripo.org/bkk/KR6i0350/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楞伽經精解評林
+  identifiers:
+    alt_id:
+    - X18n0333
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X18/X18n0333.xml
+    old_id: X18n0333
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0350_000.yaml, hash: 'sha256:51dab05134d891ca80eee347a70e503bdae9af36d6139d28daa53fe58508cef5'}
+  - {seq: 1, filename: KR6i0350_001.yaml, hash: 'sha256:a069508ed4aa1e2b285e680b03b06c5b1d2125a6303d9e1b0f309cf571d1d89b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0350_001.markers.yaml, hash: 'sha256:e8b9b00f5eca1a9a50ca8d222d7b5f5fafa5141849eac56d320570468347c112'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 40641
+  label: 楞伽阿䟦多羅寶法經精解評林
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 經題
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-2
+    span:
+    - body
+    - 520
+    - 520
+  label: 一切佛語心品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-3
+    span:
+    - body
+    - 13556
+    - 13556
+  label: 一切佛語心品第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-4
+    span:
+    - body
+    - 25128
+    - 25128
+  label: 一切佛語心品第三
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-5
+    span:
+    - body
+    - 32303
+    - 32303
+  label: 一切佛語心品第四
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0350_X_001-mulu-6
+    span:
+    - body
+    - 40620
+    - 40620
+  label: 楞伽經心印一卷
+  type: mulu
+  level: 1
+hash: sha256:631e82d569e518ec292f571e9a61d1bb086a6b0b9eaf7de05c066f82ce3fc2c4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
