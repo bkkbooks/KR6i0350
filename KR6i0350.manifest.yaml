@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0350_000.yaml, hash: 'sha256:51dab05134d891ca80eee347a70e503bdae9af36d6139d28daa53fe58508cef5'}
-  - {seq: 1, filename: KR6i0350_001.yaml, hash: 'sha256:a069508ed4aa1e2b285e680b03b06c5b1d2125a6303d9e1b0f309cf571d1d89b'}
+  - {seq: 1, filename: KR6i0350_001.yaml, hash: 'sha256:6b17a2b9d90fe94448df4c5156a99eb891b6ee50c1a324322626e098e764d0dd'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0350_001.markers.yaml, hash: 'sha256:e8b9b00f5eca1a9a50ca8d222d7b5f5fafa5141849eac56d320570468347c112'}
+  - {seq: 0, role: markers, filename: assets/KR6i0350_000.markers.yaml, hash: 'sha256:faab84d9de85bb7dfef328a9196e0b61f6f3641ce0ea25fa2fe975920b31df90'}
+  - {seq: 1, role: markers, filename: assets/KR6i0350_001.markers.yaml, hash: 'sha256:04c28daf7965d0ff8682db630c267db79e6a411bc47f8c865f42d19964081f0d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -96,7 +97,4 @@ table_of_contents:
   label: 楞伽經心印一卷
   type: mulu
   level: 1
-hash: sha256:631e82d569e518ec292f571e9a61d1bb086a6b0b9eaf7de05c066f82ce3fc2c4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:041c530ca9122519e7c29baae952bb6c7bf9d0999635726679ad5039cea89e12
